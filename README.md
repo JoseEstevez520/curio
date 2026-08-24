@@ -8,6 +8,14 @@
 
 **Curio** is a reading companion. Read a reply from an LLM (or paste any article), click a word — or select a phrase — and a full explanation appears **in place, in context**. The word never leaves the sentence it lives in, so "Mercury" in a chemistry paragraph is not "Mercury" next to "planet". Nothing is underlined at rest: curiosity is met on the click, never advertised. Works with an API key, Ollama, or whatever you've got.
 
+## In the SkillNet ecosystem
+
+[SkillNet](https://github.com/ANFAIA/SkillNet) is the main learning system in the wider project
+ecosystem. Curio's in-context reading and explanation model informs that work: explanations stay
+close to the learner's current text instead of becoming a separate chat or document. SkillNet's
+current generated-interface layer is [OpenUI](https://github.com/openai/openui); Curio remains an
+independent reading companion, not a SkillNet package dependency.
+
 ## Why Curio?
 
 | In context, in place | Curiosity, not clutter | Composed, not dumped |
